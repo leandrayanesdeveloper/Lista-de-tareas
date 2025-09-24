@@ -1,0 +1,156 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #3e6c9977;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh; 
+    margin: 150px;
+}
+
+.container {
+    background: #2464a0b6;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.295);
+    max-width: 400px;
+    flex-grow: 1; 
+    margin-top: 2rem;
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+    font-style: italic;
+}
+
+.input-area {
+    display: flex;
+    margin-bottom: 1rem;
+}
+
+#new-task-input {
+    flex-grow: 1;
+    padding: 0.75rem;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+#add-task-button {
+    padding: 0.75rem 1.5rem;
+    background-color: #3353bd;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-left: 0.5rem;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#add-task-button:hover {
+    background-color: #455aa0;
+}
+
+.todo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.todo-list li {
+    background: #f9f9f9;
+    padding: 1rem;
+    margin-bottom: 0.5rem;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.todo-list li label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.todo-list li input {
+    margin-right: 1rem;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    position: relative;
+    outline: none;
+}
+
+.todo-list li input[type="checkbox"]:checked {
+    background-color: #4c5baf;
+    border-color: #4c63af;
+}
+
+.todo-list li input[type="checkbox"]:checked::after {
+    content: '✓';
+    color: #d6d0d0;
+    font-size: 14px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.todo-list li span {
+    flex-grow: 1;
+    color: #ffffff;
+}
+
+.todo-list li input[type="checkbox"]:checked + span {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+/* Estilos para el footer */
+footer {
+    margin-top: auto;
+    padding: 1rem;
+    text-align: center;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+footer a {
+    color: #1216ee;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+ p {
+font-size: 18px;
+}
+
+    @media (max-width: 768px) {
+
+.container {
+flex-direction: column; 
+flex: 1 1 100px; 
+max-width: 200px;
+}
+
+#new-task-input {
+max-width: 80px;
+}
+
+#add-task-button {
+max-width: 70px;
+font-size: 12px;
+}
+
+
+
+}
